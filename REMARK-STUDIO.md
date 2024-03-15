@@ -22,3 +22,22 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 | RF08| O sistema deve ter uma barra de pesquisa para o usuário encontrar o filme desejado | [x] Essencial [ ] Desejável [ ] Opcional |
 | RF09| O sistema deve listar os serviços de streaming onde os filmes podem ser encontrados | [x] Essencial [ ] Desejável [ ] Opcional |
 | RF010| O sistema deve permitir que os usuários curtam e comentem nas reviews dos outros usuários | [x] Essencial [ ] Desejável [ ] Opcional |
+
+## 1.2 Requisitos não funcionais
+
+Na sequência, são apresentados os requisitos não funcionais que representam declarações sobre a qualidade do comportamento do software ou, até mesmo, restrições sobre como ele produz um resultado desejado.
+
+1.2.1 _Requisitos de software_
+
+| **Requisito** | **Descrição** |
+| ----------- | ----------- |
+| SGBD | MySQL, versão 8.0 ou superior. |
+| Linguagem de programação | Linguagem Java. |
+| Controle de acesso | O sistema deve ter o controle de acesso por usuário/subsistema. |
+| Acessibilidade | O sistema deve fornecer acessibilidade para deficientes visuais, auditivos, etc. |
+| Legais | O sistema deverá atender às normas legais, tais como padrões, leis, etc. |
+| Éticos | O sistema não apresentará aos usuários quaisquer dados de cunho privativo. |
+| Portabilidade | O sistema deverá rodar em qualquer plataforma. |
+| Segurança | O sistema deve ser protegido contra acesso não autorizado |
+| Confiabilidade | O sistema deve ser confiável e atender aos requisitos do usuário. |
+| Escalabilidade | O sistema deve ser capaz de aumentar ou diminuir conforme necessário. |
