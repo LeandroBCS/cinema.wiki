@@ -41,3 +41,18 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | Segurança | O sistema deve ser protegido contra acesso não autorizado |
 | Confiabilidade | O sistema deve ser confiável e atender aos requisitos do usuário. |
 | Escalabilidade | O sistema deve ser capaz de aumentar ou diminuir conforme necessário. |
+
+###  1.3.1. *Lista de funções do subsistema Gerenciar informações de aviões*
+
+| **Código** | **Requisito** | **Prioridade** |
+| ----------- | ----------- | ----------- |
+| RN01| O usuário terá a opção de realizar uma assinatura anual, onde ficará isento de anúncios e limites de avaliações diárias, e suas avalições irão aparecer com destaque na aba principal. | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN02|O usuário terá a opção de realizar uma assinatura mensal, onde  apenas ficará isento de anúncios. | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN03| O sistema deve ter parcerias com serviços de streaming em que listará onde os filmes poderão ser encontrados.  | [ ] Essencial [x] Desejável [ ] Opcional |
+| RN04| O sistema deve ter anúncios na versão gratuita para mantê-lo | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN05| O sistema deve ter uma loja online para compras de produtos da marca **REMARK STUDIO**.| [ ] Essencial [x] Desejável [ ] Opcional |
+| RN06| Quando chegar ao final do ano o sistema deverá automaticamente, mandar uma retrospectiva das atividades do usuário no sistema. | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN07| Os usuários mais ativos ganharam brindes mensalmente. | [ ] Essencial [x] Desejável [ ] Opcional |
+| RN08| Ao final do ano, o usuário que mais avaliar em nosso sistema, irá ganhar uma edição de colecionador de seu filme favorito.  | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN09| O sistema terá uma transmissão ao vivo anual do **OSCAR**, porém paga. | [x] Essencial [ ] Desejável [ ] Opcional |
+| RN10| O evento terá parcerias com eventos de filmes. | [ ] Essencial [x] Desejável [ ] Opcional |
