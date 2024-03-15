@@ -42,7 +42,7 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | Confiabilidade | O sistema deve ser confiável e atender aos requisitos do usuário. |
 | Escalabilidade | O sistema deve ser capaz de aumentar ou diminuir conforme necessário. |
 
-###  1.3.1. *Lista de funções do subsistema Gerenciar informações de aviões*
+### 1.3 Regras de negócio
 
 | **Código** | **Requisito** | **Prioridade** |
 | ----------- | ----------- | ----------- |
