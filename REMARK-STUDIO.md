@@ -21,7 +21,7 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 | RF07| O sistema deve permitir que o usuário crie listas de filmes | [x] Essencial [ ] Desejável [ ] Opcional |
 | RF08| O sistema deve ter uma barra de pesquisa para o usuário encontrar o filme desejado | [x] Essencial [ ] Desejável [ ] Opcional |
 | RF09| O sistema deve listar os serviços de streaming onde os filmes podem ser encontrados | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF010| O sistema deve permitir que os usuários curtam e comentem nas reviews dos outros usuários | [x] Essencial [ ] Desejável [ ] Opcional |
+| RF10| O sistema deve permitir que os usuários curtam e comentem nas reviews dos outros usuários | [x] Essencial [ ] Desejável [ ] Opcional |
 
 ## 1.2 Requisitos não funcionais
 
@@ -42,7 +42,10 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | Confiabilidade | O sistema deve ser confiável e atender aos requisitos do usuário. |
 | Escalabilidade | O sistema deve ser capaz de aumentar ou diminuir conforme necessário. |
 
-### 1.3 Regras de negócio
+## 1.3 Requisitos de negócio
+
+Na sequência, são apresentadas os requisitos de negócio responsáveis por descrever as declarações que definem ou restringem aspectos de negócio e que deverão ser implementadas pelo sistema proposto.
+
 
 | **Código** | **Requisito** | **Prioridade** |
 | ----------- | ----------- | ----------- |
