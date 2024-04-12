@@ -32,7 +32,8 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 | **Requisito** | **Descrição** |
 | ----------- | ----------- |
 | SGBD | MySQL, versão 8.0 ou superior. |
-| Linguagem de programação | Linguagem Java. |
+| Linguagem de programação | Linguagem PHP. |
+| Linguagem de marcação | Linguagem CSS. |
 | Controle de acesso | O sistema deve ter o controle de acesso por usuário/subsistema. |
 | Acessibilidade | O sistema deve fornecer acessibilidade para deficientes visuais, auditivos, etc. |
 | Legais | O sistema deverá atender às normas legais, tais como padrões, leis, etc. |
