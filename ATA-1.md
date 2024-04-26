@@ -7,9 +7,8 @@
 
 ## Pauta
 1. Elicitação de requisitos
-2. Definição do processo de desenvolvimento de software
-3. Reuniões com stakeholders
-4. Análise e documentação de requisitos
+2. Reunião com o cliente
+3. Análise e documentação de requisitos
 
 ## Discussões e Decisões
 - **Discussão 1:** Definição dos requisitos funcionais, não funcionais e de regras de negócio do sistema.
