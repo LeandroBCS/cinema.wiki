@@ -16,6 +16,9 @@
 - **Discussão 2:** Formatação do read.me
 - **Discussão 3:** Iniciação do protótipo visual do site.
 
+## Reunião com o cliente
+O método escolhido para a elicitação de requisitos foi a entrevista com o cliente, visando melhor compreensão das necessidades do usuários finais bem como a melhor qualidade e precisão do sistema.
+
 ## Tarefas e Ações
 - **Responsável:** Vitória Ribeiro
 - **Tarefa/Ação:** Gerenciamento do projeto
