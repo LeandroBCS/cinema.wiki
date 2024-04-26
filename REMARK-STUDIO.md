@@ -16,12 +16,12 @@ Na sequência, são apresentadas as funções do produto (requisitos funcionais)
 | RF02| O sistema deve permitir criação de perfis, com o nome de usuário e os seus 4 filmes favoritos.| [x] Essencial [ ] Desejável [ ] Opcional |
 | RF03| O sistema deve permitir o registro de avaliações e reviews de filmes | [x] Essencial [ ] Desejável [ ] Opcional |
 | RF04| O sistema deve permitir que o administrador cadastre filmes | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF05| O sistema deve ter um chat para os usuários conversem uns com os outros | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF06| O sistema deve permitir que o usuário avalie os filmes com um sistema de até 5 estrelas | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF07| O sistema deve permitir que o usuário crie listas de filmes | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF08| O sistema deve ter uma barra de pesquisa para o usuário encontrar o filme desejado | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF09| O sistema deve listar os serviços de streaming onde os filmes podem ser encontrados | [x] Essencial [ ] Desejável [ ] Opcional |
-| RF10| O sistema deve permitir que os usuários curtam e comentem nas reviews dos outros usuários | [x] Essencial [ ] Desejável [ ] Opcional |
+| RF05| O sistema deve ter um chat para os usuários conversem uns com os outros | [ ] Essencial [x] Desejável [ ] Opcional |
+| RF06| O sistema deve permitir que o usuário avalie os filmes com um sistema de até 5 estrelas | [ ] Essencial [x] Desejável [ ] Opcional |
+| RF07| O sistema deve permitir que o usuário crie listas de interesses de filmes | [ ] Essencial [x] Desejável [ ] Opcional |
+| RF08| O sistema deve ter uma barra de pesquisa para o usuário encontrar o filme desejado com base no nome do filme | [x] Essencial [ ] Desejável [ ] Opcional |
+| RF09| O sistema deve listar os serviços de streaming onde os filmes podem ser encontrados | [ ] Essencial [x] Desejável [ ] Opcional |
+| RF10| O sistema deve permitir que os usuários curtam e comentem nas reviews dos outros usuários | [ ] Essencial [ ] Desejável [x] Opcional |
 
 ## 1.2 Requisitos não funcionais
 
@@ -31,17 +31,20 @@ Na sequência, são apresentados os requisitos não funcionais que representam d
 
 | **Requisito** | **Descrição** |
 | ----------- | ----------- |
-| SGBD | MySQL, versão 8.0 ou superior. |
+| SGBD | MySQL, versão 8.0 ou superior. | 
 | Linguagem de programação | Linguagem PHP. |
 | Linguagem de marcação | Linguagem CSS. |
-| Controle de acesso | O sistema deve ter o controle de acesso por usuário/subsistema. |
-| Acessibilidade | O sistema deve fornecer acessibilidade para deficientes visuais, auditivos, etc. |
-| Legais | O sistema deverá atender às normas legais, tais como padrões, leis, etc. |
-| Éticos | O sistema não apresentará aos usuários quaisquer dados de cunho privativo. |
-| Portabilidade | O sistema deverá rodar em qualquer plataforma. |
-| Segurança | O sistema deve ser protegido contra acesso não autorizado |
-| Confiabilidade | O sistema deve ser confiável e atender aos requisitos do usuário. |
-| Escalabilidade | O sistema deve ser capaz de aumentar ou diminuir conforme necessário. |
+
+| **Requisito** | **Descrição** | **Prioridade**|
+| ----------- | ----------- | ----------- |
+| RNF01 | O sistema deve ter o controle de acesso por usuário/subsistema. |  [x] Essencial [ ] Desejável [ ] Opcional |
+| RNF02 | O sistema deve fornecer acessibilidade para deficientes visuais, auditivos, etc. | [ ] Essencial [x] Desejável [ ] Opcional |
+| RNF03 | O sistema deverá atender às normas legais, tais como padrões, leis, etc. |  [x] Essencial [ ] Desejável [ ] Opcional |
+| RNF04 | O sistema não apresentará aos usuários quaisquer dados de cunho privativo. |  [x] Essencial [ ] Desejável [ ] Opcional |
+| RNF05 | O sistema deverá rodar em qualquer plataforma. |  [ ] Essencial [x] Desejável [ ] Opcional |
+| RNF06 | O sistema deve ser protegido contra acesso não autorizado | [x] Essencial [ ] Desejável [ ] Opcional |
+| RNF07 | O sistema deve ser confiável e atender aos requisitos do usuário. |  [x] Essencial [ ] Desejável [ ] Opcional |
+| RNF08 | O sistema deve ser capaz de aumentar ou diminuir o tamanho das telas conforme necessário. |  [x] Essencial [ ] Desejável [ ] Opcional |
 
 ## 1.3 Requisitos de negócio
 
