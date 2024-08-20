@@ -4,11 +4,15 @@
 >## As fases típicas do modelo cascata são:
 >
 > Requisitos: Coleta e documentação detalhada dos requisitos do sistema.
-Design: Desenho da arquitetura e dos componentes do sistema com base nos requisitos.
-Implementação: Desenvolvimento do código e construção do sistema.
-Teste: Verificação e validação para garantir que o sistema atenda aos requisitos.
-Manutenção: Atualizações e correções após a entrega do sistema.
-
+>
+>Design: Desenho da arquitetura e dos componentes do sistema com base nos requisitos.
+>
+>Implementação: Desenvolvimento do código e construção do sistema.
+>
+>Teste: Verificação e validação para garantir que o sistema atenda aos requisitos.
+>
+>Manutenção: Atualizações e correções após a entrega do sistema.
+>
 >## Justificativa
 >
 >O modelo cascata foi escolhido para o desenvolvimento desse sistema pelos seguintes motivos:
