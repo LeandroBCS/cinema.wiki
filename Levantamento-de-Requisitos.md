@@ -1,4 +1,6 @@
 ## 1.1 Requisitos funcionais
+### Justificativa
+O método escolhido para a elicitação de requisitos foi a entrevista com o cliente, visando melhor compreensão das necessidades do usuários finais bem como a melhor qualidade e precisão do sistema.
 
 Na sequência, são apresentadas as funções do produto (requisitos funcionais), bem como a classificação de suas prioridades em relação aos subsistemas do _**REMARK STUDIO.**_
 
