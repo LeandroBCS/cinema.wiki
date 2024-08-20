@@ -19,6 +19,7 @@
 O método escolhido para a elicitação de requisitos foi a entrevista com o cliente, visando melhor compreensão das necessidades do usuários finais bem como a melhor qualidade e precisão do sistema.
 
 ## Tarefas e Ações
+
 - **Responsável:** Vitória Ribeiro
 - **Tarefa/Ação:** Gerenciamento do projeto
 - **Prazo:** 03 / 07
