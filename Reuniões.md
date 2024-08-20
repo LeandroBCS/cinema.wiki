@@ -20,13 +20,10 @@ O método escolhido para a elicitação de requisitos foi a entrevista com o cli
 
 ## Tarefas e Ações
 
-- **Responsável:** Vitória Ribeiro
-- **Tarefa/Ação:** Gerenciamento do projeto
-- **Prazo:** 03 / 07
-
-- **Responsável:** Leandro Cordova
-- **Tarefa/Ação:** Análise de requisitos 
-- **Prazo:** 01 / 05
+| **Responsável** | **Tarefa** | **Prazo** |
+| ----------- | ----------- | ----------- |
+| Vitória Ribeiro | Gerenciamento do projeto | 03 / 07 |
+| Leandro Cordova| Análise de requisitos | 01 / 05 |
 
 - **Responsável:** Kauan Xavier
 - **Tarefa/Ação:**  Desenvolvimento do sistema
