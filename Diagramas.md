@@ -1,5 +1,3 @@
-># Diagramas
->
 >## 1. Diagrama de caso de uso
 * inserir imagem *
 
