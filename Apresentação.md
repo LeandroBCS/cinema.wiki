@@ -1,4 +1,4 @@
-# **INTRODUÇÃO**
+# **Introdução**
 
 > O objetivo desta especificação é definir com clareza e precisão as funcionalidades e restrições que terá o sistema a ser desenvolvido, o _**REMARK STUDIO**_, e é direcionado ao público e espectadores que admiram _a sétima arte_, o _cinema_. Este documento será utilizado e verificado por todas as pessoas envolvidas na elaboração deste sistema, por isso está sujeito a modificações durante sua elaboração até a obtenção de sua aprovação. Assim que isso acontecer, o documento servirá de base para a equipe de desenvolvimento construir o sistema.
 
