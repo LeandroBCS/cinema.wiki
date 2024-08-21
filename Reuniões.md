@@ -45,10 +45,6 @@
 >1. Definição do processo de desenvolvimento
 >2. Revisão de protótipos
 >
->## Discussões
->- **Discussão 1:** Decisão processo de desenvolvimento de software
->- **Discussão 2:** Revisão dos protótipos de design
-.
 >## Processo de desenvolvimento de software
 >- Escolha do modelo cascata
 >
@@ -73,10 +69,6 @@
 >1. Definição dos diagramas
 >2. Revisão de protótipos
 >
->## Discussões
->- **Discussão 1:** Desenvolvimento dos diagramas de casos de uso e de atividade
->- **Discussão 2:** Revisão dos protótipos de design 
->
 >## Desenvolvimento dos diagramas de casos de uso e de atividade
 >- Diagramas desenvolvidos utilizando a plataforma Astah UML.
 >
@@ -99,9 +91,6 @@
 >
 >## Pauta
 >1. Revisão do protótipo
->
->## Discussões
->- **Discussão 1:** Avaliação das mudanças no protótipo
 >
 >## Avaliação das mudanças no protótipo
 >- Demonstração do protótipo para os stakeholder após as alterações solicitadas
