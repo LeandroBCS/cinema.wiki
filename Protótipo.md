@@ -11,4 +11,4 @@
 >4. **Componentes e Reutilização:** O Figma permite a criação de componentes reutilizáveis e estilos compartilhados. Isso significa que elementos comuns do site, como botões e menus, pudessem ser criados uma vez e reutilizados em várias partes do protótipo, o que garantiu consistência e economizou tempo no desenvolvimento.
 
 >## Protótipo no Figma
->[Link para acessar o protótipo](google.com)
+>[Link para acessar o protótipo](https://www.figma.com/design/nVbJtM2DLwz8kXar1ms76Z/Untitled)
