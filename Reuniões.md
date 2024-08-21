@@ -1,4 +1,4 @@
-># Ata de Reunião de Desenvolvimento de Software - Reunião 1
+># Ata de Reunião - Reunião 1
 >
 >## Informações Gerais
 >- **Data:** 12 / 04 / 2024
@@ -34,7 +34,7 @@
 
 <br><br>
 
-># Ata de Reunião de Desenvolvimento de Software - Reunião 2
+># Ata de Reunião - Reunião 2
 >
 >## Informações Gerais
 >- **Data:** 26 / 04 / 2024
@@ -62,7 +62,7 @@
 
 <br><br>
 
-># Ata de Reunião de Desenvolvimento de Software - Reunião 3
+># Ata de Reunião - Reunião 3
 >
 >## Informações Gerais
 >- **Data:** 17 / 04 / 2024
@@ -90,7 +90,7 @@
 
 <br><br>
 
-># Ata de Reunião de Desenvolvimento de Software - Reunião 4
+># Ata de Reunião - Reunião 4
 >
 >## Informações Gerais
 >- **Data:** 20 / 04 / 2024
